@@ -50,6 +50,20 @@
 	\@olimpo@so@typeofdoc@definedtrue%
 }
 
+{
+
+\def\olimpo@so@set@typeofdoc#1{%
+	\@ifundefined{olimpo@doc@#1}%
+	{%
+		%r%
+		}%
+	{%
+		\def\olimpo@so@current@doc{#1}%
+		}%
+}
+
+}
+
 \DeclareOption*{\PassOptionsToClass{\CurrentOption}{article}}
 
 \DeclareOption{tcc}{%
