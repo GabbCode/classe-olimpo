@@ -1,0 +1,7 @@
+04/05/2026
+
+() Iniciar o bloco para paginação.
+() Realizar as alterações de capítulos, seções e afins, junto com a numeração.
+() Iniciar o bloco de layout do documento.
+() Atualizar o sistema de opções.
+() Iniciar os blocos separados para cada função da seção.

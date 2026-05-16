@@ -1,0 +1,35 @@
+% Option's systems
+
+\def\olimpo@so@set@typeofdoc#1{%
+	\@ifundefined{olimpo@doctype@#1}%
+	{%
+		%r%
+		}%
+	{%
+		\csname olimpo@doctype@#1 \endcsname%
+%		\def\olimpo@so@current@doc{#1}%
+		}%
+}
+
+\let\@settypeofdoc=\olimpo@so@set@typeofdoc
+
+\DeclareOption*{\PassOptionsToClass{\CurrentOption}{article}}
+
+\def\olimpo@Declare@DocumentType#1{%
+	\DeclareOption{#1}{%
+		\@settypeofdoc{#1}%
+	}%
+}
+
+\olimpo@Declare@DocumentType{tcc}
+\olimpo@Declare@DocumentType{monografia}
+\olimpo@Declare@DocumentType{tese}
+\olimpo@Declare@DocumentType{artigo-cientifico}
+\olimpo@Declare@DocumentType{relatorio-tecnico}
+\olimpo@Declare@DocumentType{projeto-de-pesquisa}
+\olimpo@Declare@DocumentType{resumo}
+\olimpo@Declare@DocumentType{resumo-expandido}
+\olimpo@Declare@DocumentType{resenha}
+\olimpo@Declare@DocumentType{ensaio}
+
+\ProcessOptions\relax
