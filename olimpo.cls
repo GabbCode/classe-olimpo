@@ -35,7 +35,7 @@
 \ProvidesClass{\class@name}[02/05/2026 \olimpo@version\space Todo documento transforma-se em obra divina.]
 
 % Kernel systems of options
-\input{core/options.tex} % adiciona o sistema de opções
+\input{core/options/type.tex} % adiciona o sistema de opções
 
 \LoadClass[12pt, a4paper]{article}
 
